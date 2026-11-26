@@ -1,0 +1,59 @@
+{
+  "data": {
+    "competition_seasons": 67,
+    "matches": 2651,
+    "shots": 66854,
+    "moves": 4667986
+  },
+  "xg_test": [
+    {
+      "model": "Distance + angle (logistic)",
+      "log loss": 0.28729980320756066,
+      "Brier": 0.08205431591885043,
+      "AUROC": 0.7680994036704538,
+      "mean xG": 0.10194719123944807,
+      "goal rate": 0.10500977884760042
+    },
+    {
+      "model": "LightGBM (ours)",
+      "log loss": 0.2638803393225919,
+      "Brier": 0.0753817290606265,
+      "AUROC": 0.8117896581304026,
+      "mean xG": 0.10229349675479157,
+      "goal rate": 0.10500977884760042
+    },
+    {
+      "model": "StatsBomb xG (benchmark)",
+      "log loss": 0.26465460339623975,
+      "Brier": 0.07510797483054545,
+      "AUROC": 0.8088860375271951,
+      "mean xG": 0.09598540421051603,
+      "goal rate": 0.10500977884760042
+    }
+  ],
+  "penalty_xg": 0.7491803278688525,
+  "xg_best_round": 157,
+  "match": {
+    "id": 3869685,
+    "home": "Argentina",
+    "away": "France",
+    "score": {
+      "Argentina": 3,
+      "France": 3
+    },
+    "shootout": {
+      "Argentina": 4,
+      "France": 2
+    }
+  },
+  "report": {
+    "backend": "local",
+    "model": "Qwen/Qwen3-4B",
+    "check": {
+      "numbers": 21,
+      "unsupported": [],
+      "passed": true
+    },
+    "repaired": false
+  }
+}

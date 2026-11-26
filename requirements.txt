@@ -1,0 +1,13 @@
+numpy
+pandas
+requests
+lightgbm
+scikit-learn
+matplotlib
+mplsoccer
+tabulate
+# optional, installed on demand
+anthropic
+openai
+transformers
+torch

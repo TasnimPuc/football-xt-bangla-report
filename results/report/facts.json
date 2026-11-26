@@ -1,0 +1,191 @@
+{
+ "competition": "FIFA World Cup 2022",
+ "stage": "Final",
+ "date": "2022-12-18",
+ "home": "Argentina",
+ "away": "France",
+ "score": {
+  "Argentina": 3,
+  "France": 3
+ },
+ "penalty_shootout": {
+  "Argentina": 4,
+  "France": 2
+ },
+ "goals": [
+  {
+   "minute": 23,
+   "team": "Argentina",
+   "scorer": "Lionel Messi",
+   "assist": null,
+   "penalty": true,
+   "xg": 0.75
+  },
+  {
+   "minute": 36,
+   "team": "Argentina",
+   "scorer": "Ángel Di María",
+   "assist": "Alexis MacAllister",
+   "penalty": false,
+   "xg": 0.33
+  },
+  {
+   "minute": 80,
+   "team": "France",
+   "scorer": "Kylian Mbappé",
+   "assist": null,
+   "penalty": true,
+   "xg": 0.75
+  },
+  {
+   "minute": 81,
+   "team": "France",
+   "scorer": "Kylian Mbappé",
+   "assist": "Marcus Thuram",
+   "penalty": false,
+   "xg": 0.06
+  },
+  {
+   "minute": 108,
+   "team": "Argentina",
+   "scorer": "Lionel Messi",
+   "assist": null,
+   "penalty": false,
+   "xg": 0.6
+  },
+  {
+   "minute": 118,
+   "team": "France",
+   "scorer": "Kylian Mbappé",
+   "assist": null,
+   "penalty": true,
+   "xg": 0.75
+  }
+ ],
+ "team_stats": {
+  "Argentina": {
+   "goals": 3,
+   "shots": 20,
+   "on target": 10,
+   "xG (ours)": 2.96,
+   "xG (StatsBomb)": 2.76,
+   "big chances (xG≥0.3)": 3,
+   "passes": 693,
+   "pass accuracy %": 80.8,
+   "share of passes %": 54.9
+  },
+  "France": {
+   "goals": 3,
+   "shots": 10,
+   "on target": 5,
+   "xG (ours)": 1.96,
+   "xG (StatsBomb)": 2.27,
+   "big chances (xG≥0.3)": 2,
+   "passes": 570,
+   "pass accuracy %": 76.1,
+   "share of passes %": 45.1
+  }
+ },
+ "top_xt_players": [
+  {
+   "team": "Argentina",
+   "player": "Lionel Messi",
+   "xt_added": 0.29
+  },
+  {
+   "team": "Argentina",
+   "player": "Ángel Di María",
+   "xt_added": 0.21
+  },
+  {
+   "team": "Argentina",
+   "player": "Rodrigo De Paul",
+   "xt_added": 0.19
+  },
+  {
+   "team": "France",
+   "player": "Kylian Mbappé",
+   "xt_added": 0.19
+  },
+  {
+   "team": "France",
+   "player": "Marcus Thuram",
+   "xt_added": 0.11
+  },
+  {
+   "team": "France",
+   "player": "Randal Kolo",
+   "xt_added": 0.1
+  }
+ ],
+ "best_chances": [
+  {
+   "team": "Argentina",
+   "player": "Lionel Messi",
+   "minute": 23,
+   "xg": 0.75,
+   "outcome": "Goal"
+  },
+  {
+   "team": "France",
+   "player": "Kylian Mbappé",
+   "minute": 80,
+   "xg": 0.75,
+   "outcome": "Goal"
+  },
+  {
+   "team": "France",
+   "player": "Kylian Mbappé",
+   "minute": 118,
+   "xg": 0.75,
+   "outcome": "Goal"
+  },
+  {
+   "team": "Argentina",
+   "player": "Lionel Messi",
+   "minute": 108,
+   "xg": 0.6,
+   "outcome": "Goal"
+  },
+  {
+   "team": "Argentina",
+   "player": "Ángel Di María",
+   "minute": 36,
+   "xg": 0.33,
+   "outcome": "Goal"
+  }
+ ],
+ "top_pass_pairs": [
+  {
+   "team": "Argentina",
+   "players": "Nicolás Otamendi ↔ Cristian Romero",
+   "passes": 21
+  },
+  {
+   "team": "Argentina",
+   "players": "Rodrigo De Paul ↔ Nahuel Molina",
+   "passes": 18
+  },
+  {
+   "team": "Argentina",
+   "players": "Nicolás Otamendi ↔ Nicolás Tagliafico",
+   "passes": 18
+  },
+  {
+   "team": "France",
+   "players": "Raphaël Varane ↔ Dayotchanculle Upamecano",
+   "passes": 12
+  },
+  {
+   "team": "France",
+   "players": "Jules Koundé ↔ Ousmane Dembélé",
+   "passes": 10
+  },
+  {
+   "team": "France",
+   "players": "Jules Koundé ↔ Raphaël Varane",
+   "passes": 9
+  }
+ ],
+ "data_note": "xG = our LightGBM model; xT = Expected Threat added by successful passes and carries."
+}

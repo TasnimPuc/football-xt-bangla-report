@@ -1,0 +1,6 @@
+outputs/
+__pycache__/
+.ipynb_checkpoints/
+*.parquet
+.env
+results_for_github.zip
