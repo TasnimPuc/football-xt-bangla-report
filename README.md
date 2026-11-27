@@ -1,5 +1,7 @@
 # Football xG + Expected Threat → automatic Bangla match report
 
+![repo health](https://img.shields.io/endpoint?url=https://raw.githubusercontent.com/TasnimPuc/bd-rooftop-solar-calculator/main/.github/health/badge.json)
+
 Turns StatsBomb event data into **football analytics plus Bangla content** that can be posted as is:
 an own **xG model**, an **Expected Threat (xT)** grid, match visuals, and a **Bangla match report + Facebook post** that an
 LLM writes **only from computed facts**. Every number in the text is checked against those facts.
